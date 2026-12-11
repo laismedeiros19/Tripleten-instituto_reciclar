@@ -1,0 +1,41 @@
+INÍCIO
+
+    numeroSecreto ← Sortear número inteiro entre 1 e 100
+    tentativas ← 0
+    limiteTentativas ← 6
+    acertou ← FALSO
+
+    EXIBIR "Bem-vindo ao jogo de adivinhação!"
+    EXIBIR "Você tem 6 tentativas para acertar o número."
+
+    ENQUANTO acertou = FALSO E tentativas < limiteTentativas FAÇA
+
+        EXIBIR "Digite um número entre 1 e 100:"
+        LER palpite
+
+        tentativas ← tentativas + 1
+
+        SE palpite = numeroSecreto ENTÃO
+            acertou ← VERDADEIRO
+
+        SENÃO SE palpite < numeroSecreto ENTÃO
+            EXIBIR "O número secreto é maior."
+
+        SENÃO
+            EXIBIR "O número secreto é menor."
+
+        FIM SE
+
+    FIM ENQUANTO
+
+    SE acertou = VERDADEIRO ENTÃO
+        EXIBIR "Parabéns! Você acertou!"
+        EXIBIR "Número de tentativas:", tentativas
+
+    SENÃO
+        EXIBIR "Suas tentativas acabaram!"
+        EXIBIR "O número secreto era:", numeroSecreto
+
+    FIM SE
+
+FIM
